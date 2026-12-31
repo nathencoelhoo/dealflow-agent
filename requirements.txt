@@ -1,0 +1,26 @@
+# ─────────────────────────────────────────────────────────────
+# DealFlow-Agent — dependencies (Python 3.10+)
+# ─────────────────────────────────────────────────────────────
+
+# Core numerics & typing (Phase 1)
+numpy>=1.26
+numpy-financial>=1.0.0
+pandas>=2.1
+pydantic>=2.6,<3
+openpyxl>=3.1
+
+# Zero-paywall data (Phase 2)
+edgartools>=3.0
+yfinance>=0.2.40
+
+# LLM abstraction — Anthropic / OpenAI / Gemini / Groq / Ollama (Phase 3)
+litellm>=1.40
+langgraph>=0.2
+python-dotenv>=1.0
+
+# Executive dashboard (Phase 4)
+streamlit>=1.35
+plotly>=5.20
+
+# Dev / QA
+pytest>=8.0
